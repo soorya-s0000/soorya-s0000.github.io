@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Soorya Sastri | Mechanical Engineering Portfolio</title>
-  <meta name="description" content="Soorya Sastri — Rutgers University mechanical engineering student specializing in mechanical design, prototyping, FEA simulation, and hardware validation. Seeking Summer 2027 engineering internships.">
+  <meta name="description" content="Soorya Sastri — Rutgers University mechanical engineering student specializing in mechanical design, composite manufacturing, prototyping, and hardware validation. Seeking Summer 2027 engineering internships.">
   <meta name="author" content="Soorya Sastri">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#080c18">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Soorya Sastri Portfolio">
   <meta property="og:title" content="Soorya Sastri | Mechanical Engineering Portfolio">
-  <meta property="og:description" content="Designed with purpose. Built to perform. Mechanical design, rapid prototyping, FEA simulation, and hardware validation.">
+  <meta property="og:description" content="Designed with purpose. Built to perform. Mechanical design, composite manufacturing, rapid prototyping, and hardware validation.">
   <meta property="og:url" content="https://soorya-s0000.github.io/">
   <meta property="og:image" content="https://soorya-s0000.github.io/images/social-preview.jpg">
   <meta property="og:image:alt" content="Soorya Sastri — Mechanical Engineering Portfolio">
@@ -26,7 +26,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Soorya Sastri | Mechanical Engineering Portfolio">
-  <meta name="twitter:description" content="Rutgers mechanical engineering student focused on mechanical design, prototyping, and hardware validation.">
+  <meta name="twitter:description" content="Rutgers mechanical engineering student focused on mechanical design, composite manufacturing, prototyping, and hardware validation.">
   <meta name="twitter:image" content="https://soorya-s0000.github.io/images/social-preview.jpg">
 
   <!-- Favicon -->
@@ -226,9 +226,7 @@
     /* Sections & Typography */
     section { padding: 72px 0; }
     .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      display: block;
       color: var(--primary-bright);
       text-transform: uppercase;
       letter-spacing: 0.12em;
@@ -269,7 +267,7 @@
       color: var(--primary-bright);
       font-size: 0.84rem;
       font-weight: 600;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
     .availability-dot {
       width: 8px;
@@ -320,7 +318,7 @@
       display: block;
       font-size: 0.88rem;
       color: var(--text-muted);
-      line-height: 1.4;
+      line-height: 1.42;
     }
 
     /* Tier Labels */
@@ -379,10 +377,10 @@
     .card.lead-project {
       grid-column: 1 / -1;
       display: grid;
-      grid-template-columns: 1.12fr 1fr;
+      grid-template-columns: 1.05fr 1fr;
       gap: 32px;
       padding: 32px;
-      align-items: center;
+      align-items: start;
       border-color: rgba(96, 165, 250, 0.45);
       box-shadow: 0 18px 42px rgba(4, 8, 18, 0.45);
     }
@@ -473,7 +471,7 @@
     }
     .card-footer {
       margin-top: auto;
-      padding-top: 4px;
+      padding-top: 6px;
     }
 
     /* Visual Frames & Mini Charts */
@@ -486,6 +484,9 @@
     }
     .lead-project .visual-frame {
       margin: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
     }
     .visual-frame img {
       width: 100%;
@@ -493,7 +494,8 @@
       object-fit: cover;
     }
     .lead-project .visual-frame img {
-      max-height: 440px;
+      flex: 1 1 auto;
+      max-height: 520px;
       object-fit: cover;
     }
     .visual-frame figcaption {
@@ -501,7 +503,7 @@
       font-size: 0.8rem;
       color: var(--text-muted);
       border-top: 1px solid var(--border);
-      background: rgba(8, 12, 24, 0.7);
+      background: rgba(8, 12, 24, 0.82);
     }
     .schematic-box {
       padding: 16px;
@@ -543,6 +545,7 @@
     .bar-label {
       display: flex;
       justify-content: space-between;
+      gap: 10px;
       font-size: 0.82rem;
       color: var(--text);
       margin-bottom: 4px;
@@ -550,6 +553,7 @@
     .bar-label span:last-child {
       color: var(--primary-bright);
       font-weight: 600;
+      white-space: nowrap;
     }
     .bar-track {
       height: 8px;
@@ -561,15 +565,14 @@
       height: 100%;
       border-radius: 999px;
     }
-    .bar-fill.frame { background: #64748b; }
     .bar-fill.payload { background: linear-gradient(90deg, var(--primary), var(--secondary)); }
 
-    /* Secondary Projects Grid (Tier 2 — Compact & Subordinate) */
+    /* Secondary Projects Grid (Tier 2 — Compact, Uniform Bottom Alignment) */
     .secondary-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 18px;
-      align-items: start;
+      align-items: stretch;
     }
     .card.compact {
       padding: 20px;
@@ -578,8 +581,11 @@
     .card.compact h3 {
       font-size: 1.14rem;
     }
+    .card.compact .visual-frame {
+      margin-bottom: 14px;
+    }
     .card.compact .visual-frame img {
-      max-height: 155px;
+      height: 150px;
       object-fit: cover;
     }
     .card.compact .card-summary {
@@ -671,7 +677,7 @@
       color: var(--text);
       border: 1px solid var(--border-strong);
       border-radius: 18px;
-      width: min(860px, calc(100vw - 32px));
+      width: min(880px, calc(100vw - 32px));
       max-height: 88vh;
       max-height: 88dvh;
       padding: 0;
@@ -713,6 +719,18 @@
       font-size: 1.35rem;
       border-radius: 10px;
     }
+    .contrib-callout {
+      background: rgba(96, 165, 250, 0.08);
+      border: 1px solid rgba(96, 165, 250, 0.3);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0 18px;
+    }
+    .contrib-callout h4 {
+      margin: 0 0 6px 0 !important;
+      color: var(--primary-bright);
+    }
     .case h4 {
       font-size: 1.05rem;
       color: var(--primary-bright);
@@ -730,6 +748,7 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
       margin-top: 18px;
+      align-items: start;
     }
     .modal-gallery figure {
       margin: 0;
@@ -741,14 +760,20 @@
     .modal-gallery figure.wide {
       grid-column: 1 / -1;
     }
+    .modal-gallery figure.light-plot .plot-surface {
+      background: #f8fafc;
+      padding: 10px;
+    }
     .modal-gallery img {
       width: 100%;
       border-radius: 0;
     }
     .modal-gallery figcaption {
-      padding: 8px 12px;
+      padding: 9px 12px;
       font-size: 0.8rem;
       color: var(--text-muted);
+      background: #090e1c;
+      border-top: 1px solid var(--border);
     }
 
     /* Footer */
@@ -836,10 +861,10 @@
         <span class="availability-dot" aria-hidden="true"></span>
         Seeking Summer 2027 Mechanical Engineering Internships
       </div>
-      <div class="eyebrow">Mechanical Design · Prototyping · Hardware Validation</div>
+      <div class="eyebrow">Mechanical Design · Composite Manufacturing · Hardware Validation</div>
       <h1>Designed with purpose.<br><span class="accent">Built to perform.</span></h1>
       <p class="hero-lead">
-        I’m Soorya Sastri, a Rutgers University mechanical engineering student (Class of 2028) turning CAD models and FEA simulations into tested physical hardware—from rocket payload vibration isolation to manufacturing systems and competition robotics.
+        I’m Soorya Sastri, a Rutgers University mechanical engineering student (Class of 2028) turning CAD designs into fabricated, tested hardware—from carbon-fiber/Innegra rocket payload isolation to manufacturing operations and competition robotics.
       </p>
       <div class="actions">
         <a class="button" href="#work">Explore Flagship Projects</a>
@@ -850,15 +875,15 @@
       <div class="metrics" aria-label="Key engineering metrics">
         <div class="metric">
           <strong>77.3%</strong>
-          <span>Peak acceleration reduction in rocket flight (18.0 g → 4.09 g)</span>
+          <span>Peak acceleration reduction in rocket flight (18.0&nbsp;g → 4.09&nbsp;g)</span>
         </div>
         <div class="metric">
           <strong>94.9%</strong>
-          <span>Peak acceleration reduction in lab shock testing (35.1 g → 1.80 g)</span>
+          <span>Peak acceleration reduction in Marotta shock testing (35.1&nbsp;g → 1.80&nbsp;g)</span>
         </div>
         <div class="metric">
           <strong>11</strong>
-          <span>Hardware validation tests run across flight and lab cycles</span>
+          <span>Hardware validation tests across flight and vibration-table cycles</span>
         </div>
         <div class="metric">
           <strong>17</strong>
@@ -874,7 +899,7 @@
           <div class="eyebrow">Selected Work</div>
           <h2>Engineering in action.</h2>
           <p class="section-sub">
-            Major mechanical engineering, hardware validation, and manufacturing projects are featured first, followed by supporting fabrication and spatial design work.
+            Major mechanical engineering, hardware manufacturing, and operations projects are featured first, followed by supporting shop diagnostics and spatial design work.
           </p>
         </div>
       </div>
@@ -882,15 +907,15 @@
       <!-- TIER 1: Flagship Projects -->
       <div class="tier-header">
         <span class="tier-title">Flagship Engineering Projects</span>
-        <span class="tier-note">End-to-end design, simulation, fabrication, and operational impact</span>
+        <span class="tier-note">End-to-end design, composite manufacturing, testing, and operational impact</span>
       </div>
 
       <div class="flagship-grid">
         <!-- Project 01: Full-Width Featured Lead Project -->
         <article class="card flagship lead-project">
           <figure class="visual-frame">
-            <img src="images/payload-assembly.jpg" alt="Assembled rocket payload vibration-isolation flight capsule with woven Innegra shell and electronics" loading="lazy" decoding="async" width="551" height="734">
-            <figcaption>Team 600 flight capsule with woven Innegra composite shell. Photo from Aditya Sharma’s team report.</figcaption>
+            <img src="images/payload-assembly.jpg" alt="Assembled rocket payload vibration-isolation flight capsule with carbon fiber and woven Innegra shell" loading="lazy" decoding="async" width="551" height="734">
+            <figcaption>Team 600 flight capsule with carbon-fiber/Innegra composite shell. Photo from Aditya Sharma’s team report.</figcaption>
           </figure>
           <div class="card-body">
             <div class="badge-row">
@@ -898,50 +923,53 @@
               <span class="badge category-badge">Aerospace Hardware</span>
             </div>
             <h3>Aerospace Payload Vibration Isolation</h3>
-            <p class="role-meta">Payload Team Lead · Rutgers Rocket Propulsion Lab · Jan 2025 – Present</p>
+            <p class="role-meta">Payload Team Lead · Rutgers Rocket Propulsion Lab · Jan&nbsp;2025&nbsp;–&nbsp;Present</p>
             <p class="card-summary">
-              Led a 20-week design, simulation, composite fabrication, and test campaign to protect rocket payload electronics from extreme launch shock and vibration using a 3D-printed reentrant auxetic TPU honeycomb core inside a woven Innegra shell.
+              Led mechanical design and composite manufacturing of a vibration-isolating rocket payload capsule—3D-printing the reentrant auxetic TPU honeycomb core, cutting and laying up the carbon fiber and Innegra outer layers, and overseeing vibration-table shock testing at Marotta Controls Inc.
             </p>
 
             <div class="bar-chart" aria-label="Measured peak acceleration reduction">
               <div class="bar-chart-title">Measured Peak Acceleration (Capsule vs. Frame)</div>
               <div class="bar-row">
-                <div class="bar-label"><span>Flight Frame (18.0 g) vs. Payload (4.09 g)</span><span>−77.3%</span></div>
+                <div class="bar-label"><span>Flight Frame (18.0&nbsp;g) vs. Payload (4.09&nbsp;g)</span><span>−77.3%</span></div>
                 <div class="bar-track"><div class="bar-fill payload" style="width: 77.3%;"></div></div>
               </div>
               <div class="bar-row">
-                <div class="bar-label"><span>Lab Shock Frame (35.1 g) vs. Payload (1.80 g)</span><span>−94.9%</span></div>
+                <div class="bar-label"><span>Marotta Lab Shock (35.1&nbsp;g) vs. Payload (1.80&nbsp;g)</span><span>−94.9%</span></div>
                 <div class="bar-track"><div class="bar-fill payload" style="width: 94.9%;"></div></div>
               </div>
             </div>
 
             <ul class="tag-list">
               <li>SolidWorks</li>
-              <li>ANSYS FEA</li>
-              <li>MATLAB</li>
               <li>3D-Printed TPU</li>
-              <li>Innegra Composites</li>
+              <li>Carbon Fiber &amp; Innegra</li>
+              <li>Vibration Table Testing</li>
+              <li>ANSYS FEA</li>
             </ul>
             <div class="card-footer">
               <details>
                 <summary>View Full Case Study</summary>
                 <div class="case">
-                  <h4>Role &amp; Scope</h4>
-                  <p>Payload Team Lead for Rutgers Rocket Propulsion Lab over a 20-week development cycle. Owned mechanical design direction, ANSYS trade studies, prototype fabrication support, final assembly supervision, and 11-test validation analysis.</p>
+                  <div class="contrib-callout">
+                    <h4>My Direct Contributions</h4>
+                    <p>Owned mechanical design and manufacturing of the vibration-isolating capsule: 3D-printed the reentrant auxetic TPU honeycomb core, cut and laid up the carbon fiber and woven Innegra composite outer layers, supervised final hardware integration, and oversaw controlled vibration-table shock testing at <strong>Marotta Controls Inc.</strong> (Pre-flight ANSYS harmonic response FEA and post-flight telemetry documentation are from Team 600’s 2025 IREC SDL Payload Challenge report by Aditya Sharma.)</p>
+                  </div>
                   <h4>The Challenge</h4>
-                  <p>Sensitive onboard rocket electronics face high-amplitude launch vibration and shock loads that can cause solder-joint fatigue, sensor saturation, or structural failure if mounted rigidly to the airframe.</p>
-                  <h4>Engineering Approach</h4>
+                  <p>Sensitive onboard rocket electronics (Teensy 4.1 microcontroller, H3LIS331DL 3-axis accelerometer, battery, and wiring harness) face severe launch vibration and axial shock loads that can trigger solder-joint fatigue, connector loosening, or structural failure.</p>
+                  <h4>Design, Manufacturing &amp; Validation Approach</h4>
                   <ul>
-                    <li>Modeled the complete payload isolation capsule in SolidWorks and evaluated competing cellular core geometries in ANSYS finite element analysis (FEA).</li>
-                    <li>Compared standard hexagonal honeycomb against reentrant auxetic honeycomb cells at equal wall thickness, selecting the reentrant geometry for superior predicted energy dissipation and damping.</li>
-                    <li>Fabricated a flexible 3D-printed TPU honeycomb core paired with a lightweight woven Innegra composite outer shell, then supervised mechanical integration and final assembly.</li>
-                    <li>Instrumented both the rocket frame and isolated payload with accelerometers across 11 laboratory and flight tests, processing raw time-series shock data in MATLAB.</li>
+                    <li><strong>Cellular core fabrication:</strong> Selected reentrant auxetic honeycomb geometry over standard hexagonal cells at equal wall thickness for superior predicted damping, and 3D-printed the flexible TPU core.</li>
+                    <li><strong>Composite shell layup:</strong> Cut and laid up multi-layer carbon fiber and woven Innegra outer composite skins to absorb high-energy transient loads while maintaining structural stiffness and zero delamination.</li>
+                    <li><strong>Ground vibration testing:</strong> Oversaw controlled axial shock and vibration-table qualification testing at Marotta Controls Inc. to establish baseline isolation performance prior to launch.</li>
+                    <li><strong>Team FEA &amp; flight correlation:</strong> Pre-flight ANSYS harmonic response analysis (80–6000&nbsp;Hz, 0.101&nbsp;in peak deformation at 6000&nbsp;Hz) and flight telemetry confirmed continuous isolation without structural cracking or connector loosening.</li>
                   </ul>
                   <h4>Verified Results</h4>
                   <ul>
-                    <li><strong>Flight test:</strong> Reduced peak acceleration from 18.0 g at the frame to 4.09 g at the payload (77.3% reduction).</li>
-                    <li><strong>Laboratory shock test:</strong> Reduced peak acceleration from 35.1 g at the frame to 1.80 g at the payload (94.9% reduction).</li>
-                    <li><em>Scope note:</em> Measured reductions characterize the complete integrated capsule assembly (TPU core + Innegra shell), not the isolated honeycomb geometry alone.</li>
+                    <li><strong>Marotta Controls lab shock test:</strong> Reduced peak acceleration from 35.1&nbsp;g axial input to 1.80&nbsp;g at the internal payload (94.9% reduction).</li>
+                    <li><strong>Flight test:</strong> Reduced peak acceleration from 18.0&nbsp;g at the rocket frame to 4.09&nbsp;g at the payload (77.3% reduction; 0.23 transmissibility).</li>
+                    <li><strong>Post-flight structural inspection:</strong> Zero Innegra/carbon shell delamination, zero TPU honeycomb shear cracking, and zero bulkhead debonding across 11 validation tests.</li>
+                    <li><em>Scope note:</em> Measured reductions characterize the complete integrated capsule assembly (TPU core + composite shell), not the isolated honeycomb geometry alone.</li>
                   </ul>
                   <div class="modal-gallery">
                     <figure>
@@ -950,11 +978,23 @@
                     </figure>
                     <figure>
                       <img src="images/payload-cad.jpg" alt="ANSYS finite element model showing reentrant honeycomb cells with outer shell hidden" loading="lazy" decoding="async">
-                      <figcaption>ANSYS FEA model with composite shell hidden.</figcaption>
+                      <figcaption>ANSYS FEA model with outer composite shell hidden.</figcaption>
+                    </figure>
+                    <figure class="wide light-plot">
+                      <div class="plot-surface">
+                        <img src="images/ansys-frequency-response.png" alt="ANSYS Harmonic Response plot showing amplitude in inches and phase angle in degrees from 80 to 6000 Hz" loading="lazy" decoding="async">
+                      </div>
+                      <figcaption>ANSYS Harmonic Response (80–6000&nbsp;Hz): Amplitude (in) and phase angle (°) across the vibration isolation bay.</figcaption>
                     </figure>
                     <figure class="wide">
-                      <img src="images/honeycomb-comparison.jpg" alt="Geometric comparison of standard hexagonal honeycomb cell versus reentrant hourglass auxetic cell" loading="lazy" decoding="async">
-                      <figcaption>Hexagonal vs. reentrant auxetic cell comparison. Photos, model, and test data: Aditya Sharma, Team 600, 2025 IREC SDL Payload Challenge, pp. 2–5, 9, 12–14.</figcaption>
+                      <img src="images/ansys-deformation.png" alt="ANSYS Harmonic Response total deformation contour plot at 6000 Hz showing 0.10107 in max deformation" loading="lazy" decoding="async">
+                      <figcaption>ANSYS Harmonic Response: Total deformation contour at 6000&nbsp;Hz (0.101&nbsp;in max).</figcaption>
+                    </figure>
+                    <figure class="wide light-plot">
+                      <div class="plot-surface">
+                        <img src="images/honeycomb-comparison.jpg" alt="Geometric comparison of standard hexagonal honeycomb cell versus reentrant hourglass auxetic cell" loading="lazy" decoding="async">
+                      </div>
+                      <figcaption>Hexagonal vs. reentrant auxetic cell geometry. Photos, ANSYS plots, and flight data: Aditya Sharma, Team 600, 2025 IREC SDL Payload Challenge.</figcaption>
                     </figure>
                   </div>
                 </div>
@@ -988,14 +1028,14 @@
               </svg>
             </div>
             <h3>Manufacturing Process &amp; Operations Improvement</h3>
-            <p class="role-meta">Master Planning / CM Planning Intern · L’Oréal USA · Jun – Aug 2025</p>
+            <p class="role-meta">Master Planning / CM Planning Intern · L’Oréal USA · Jun&nbsp;–&nbsp;Aug&nbsp;2025</p>
             <p class="card-summary">
-              Modernized plant planning workflows across internal and contract manufacturing operations by piloting a live performance tracking tool, authoring 17 standardized work instructions, and revising production transfer procedures.
+              Modernized plant planning workflows across internal and contract manufacturing operations—piloting a performance tracking tool, authoring 17 standardized work instructions, and maintaining full schedule adherence while covering for the planning manager.
             </p>
             <div class="kpi-pills">
               <span class="kpi-pill"><strong>17</strong> Work Instructions</span>
               <span class="kpi-pill"><strong>KPI</strong> Tracking Pilot</span>
-              <span class="kpi-pill"><strong>CM</strong> Transfer Revamp</span>
+              <span class="kpi-pill"><strong>On-Target</strong> Schedule Adherence</span>
             </div>
             <ul class="tag-list">
               <li>Production Planning</li>
@@ -1008,7 +1048,7 @@
                 <summary>View Full Case Study</summary>
                 <div class="case">
                   <h4>Role &amp; Scope</h4>
-                  <p>Master Planning / Contract Manufacturing (CM) Planning Intern at L’Oréal USA during Summer 2025. Owned documentation standardization, performance visibility tooling, and interim schedule oversight while covering for the planning manager.</p>
+                  <p>Master Planning / Contract Manufacturing (CM) Planning Intern at L’Oréal USA during Summer 2025. Owned documentation standardization, planner performance-visibility tooling, and interim schedule oversight while covering for the planning manager.</p>
                   <h4>The Challenge</h4>
                   <p>Plant planners needed consistent visibility into manufacturing performance metrics and clearer, repeatable procedures when transferring production runs between internal lines and external contract manufacturers.</p>
                   <h4>Engineering &amp; Operations Approach</h4>
@@ -1016,10 +1056,10 @@
                     <li>Built and piloted a manufacturing performance tracking tool giving plant planners structured access to operational KPIs.</li>
                     <li>Authored 17 standardized work instructions to eliminate ambiguity across recurring planning and handoff tasks.</li>
                     <li>Audited and revised contract manufacturing (CM) transfer procedures to tighten cross-team alignment.</li>
-                    <li>Coordinated contractor production schedules and maintained operational continuity while covering for the planning manager.</li>
+                    <li>Coordinated contractor production schedules and oversaw daily execution while covering for the planning manager.</li>
                   </ul>
                   <h4>Results &amp; Impact</h4>
-                  <p>Delivered 17 adopted work instructions, validated a planner-facing performance tracking pilot, and streamlined contract manufacturing handoffs across live production schedules.</p>
+                  <p>Delivered 17 adopted work instructions, validated a planner-facing performance tracking pilot, streamlined contract manufacturing handoffs, and supported full schedule adherence across planned production runs (proprietary figures omitted per confidentiality).</p>
                 </div>
               </details>
             </div>
@@ -1037,7 +1077,6 @@
               <svg viewBox="0 0 420 150" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="82" y="26" width="256" height="98" rx="12" fill="rgba(16,24,45,0.8)" stroke="#60a5fa" stroke-width="1.6"/>
                 <rect x="116" y="46" width="188" height="58" rx="6" fill="none" stroke="#3b4b72" stroke-width="1.2" stroke-dasharray="5 4"/>
-                <!-- 4 Swerve Modules -->
                 <rect x="64" y="16" width="38" height="38" rx="8" fill="#141e38" stroke="#a78bfa" stroke-width="1.8"/>
                 <circle cx="83" cy="35" r="9" stroke="#60a5fa" stroke-width="1.5"/>
                 <rect x="318" y="16" width="38" height="38" rx="8" fill="#141e38" stroke="#a78bfa" stroke-width="1.8"/>
@@ -1051,7 +1090,7 @@
               </svg>
             </div>
             <h3>Competition Robotics Drivetrain Development</h3>
-            <p class="role-meta">Mechanical Captain · FIRST Robotics Competition Team 1923 · 2021 – 2024</p>
+            <p class="role-meta">Mechanical Captain · FRC Team 1923 · 2021&nbsp;–&nbsp;2024</p>
             <p class="card-summary">
               Led drivetrain architecture and shop fabrication across three competitive FRC seasons—designing SolidWorks swerve-drive chassis integrated with Kraken motors, coordinating outside vendors, and machining custom hardware under tight build deadlines.
             </p>
@@ -1071,7 +1110,7 @@
                 <summary>View Full Case Study</summary>
                 <div class="case">
                   <h4>Role &amp; Scope</h4>
-                  <p>Mechanical Captain for FIRST Robotics Competition (FRC) Team 1923 from 2021 to 2024. Directed drivetrain CAD, manufacturing handoffs, and hands-on shop fabrication across three consecutive build seasons.</p>
+                  <p>Mechanical Captain for FIRST Robotics Competition (FRC) Team 1923 from 2021 to 2024. Directed drivetrain CAD, vendor manufacturing handoffs, and hands-on shop fabrication across three consecutive build seasons.</p>
                   <h4>The Challenge</h4>
                   <p>Deliver high-agility, competition-ready robot drivetrains within strict seasonal game rules, weight limits, and compressed multi-week fabrication timelines.</p>
                   <h4>Engineering &amp; Fabrication Approach</h4>
@@ -1081,7 +1120,7 @@
                     <li>Manufactured and finished custom aluminum and sheet-metal components using lathes, bandsaws, chop saws, sanders, and sheet metal brakes.</li>
                   </ul>
                   <h4>Results &amp; Impact</h4>
-                  <p>Delivered reliable, field-tested competition drivetrains across three seasons while building deep DFM intuition and hands-on shop leadership.</p>
+                  <p>Delivered reliable, field-tested competition drivetrains across three seasons while building deep DFM intuition and hands-on shop leadership. <em>(Original school-hosted CAD archives are no longer accessible post-graduation.)</em></p>
                 </div>
               </details>
             </div>
@@ -1107,9 +1146,9 @@
               <figcaption>AI-assisted conceptual layout study; not a structural design.</figcaption>
             </figure>
             <h3>Multilevel Theatrical Set Design (<em>Newsies</em>)</h3>
-            <p class="role-meta">Set Design &amp; Production Planning · Livingston Theater Company · Sep 2025 – Present</p>
+            <p class="role-meta">Set Design &amp; Production Planning · Livingston Theater Company · Sep&nbsp;2025&nbsp;–&nbsp;Present</p>
             <p class="card-summary">
-              Drafted a fixed multilevel Vectorworks stage layout linking 7 ft and 2 ft platforms via a central staircase while keeping center stage open for full-cast choreography.
+              Drafted a fixed multilevel Vectorworks stage layout linking 7&nbsp;ft and 2&nbsp;ft platforms via a central staircase while keeping center stage open for full-cast choreography.
             </p>
             <ul class="tag-list">
               <li>Vectorworks</li>
@@ -1139,7 +1178,7 @@
               <span class="badge category-badge">Diagnostics &amp; Shop Ops</span>
             </div>
             <h3>Equipment Troubleshooting &amp; Maintenance</h3>
-            <p class="role-meta">Woodshop Student Assistant · Rutgers University Makerspace · Sep 2025 – Present</p>
+            <p class="role-meta">Woodshop Student Assistant · Rutgers University Makerspace · Sep&nbsp;2025&nbsp;–&nbsp;Present</p>
             <p class="card-summary">
               Maintain and troubleshoot 10+ fabrication machines, train students on safe operation, and eliminated severe bandsaw blade vibration by isolating an undersized upper wheel tire.
             </p>
@@ -1152,12 +1191,12 @@
               <details>
                 <summary>View Case Study</summary>
                 <div class="case">
-                  <h4>The Challenge</h4>
-                  <p>Keep 10+ high-use student fabrication machines safe and reliable, including diagnosing persistent, excessive bandsaw blade vibration that degraded cut accuracy.</p>
-                  <h4>My Approach</h4>
-                  <p>Inspected the drive and tracking assembly beyond surface tension adjustments, traced the vibration to an undersized upper wheel tire, and replaced the component.</p>
-                  <h4>Results</h4>
-                  <p>Eliminated blade vibration immediately upon replacement and restored safe student access while continuing to advise makers on material selection and machine-appropriate fabrication.</p>
+                  <h4>Symptom</h4>
+                  <p>Persistent, excessive bandsaw blade vibration degraded cut accuracy and created an unsafe operating condition in a high-use student woodshop.</p>
+                  <h4>Root-Cause Investigation</h4>
+                  <p>Inspected the drive and tracking assembly beyond routine blade-tension adjustments and identified an undersized upper wheel tire causing uneven tracking.</p>
+                  <h4>Corrective Action &amp; Results</h4>
+                  <p>Replaced the upper wheel tire, immediately eliminating blade vibration and restoring safe student access across 10+ maintained shop machines.</p>
                 </div>
               </details>
             </div>
@@ -1220,20 +1259,20 @@
         </div>
         <div class="cap-card">
           <h3>Simulation &amp; Hardware Validation</h3>
-          <p>Finite element vibration analysis, shock/vibration testing, accelerometer instrumentation, and MATLAB test-data processing.</p>
+          <p>Vibration-table shock qualification, finite element vibration analysis, accelerometer instrumentation, and MATLAB test-data processing.</p>
           <ul class="tag-list">
+            <li>Vibration Table Testing</li>
             <li>ANSYS FEA</li>
             <li>MATLAB</li>
-            <li>Accelerometer Data</li>
             <li>Vibration Isolation</li>
           </ul>
         </div>
         <div class="cap-card">
-          <h3>Prototyping &amp; Shop Fabrication</h3>
-          <p>Rapid prototyping, composite layups, precision mechanical assembly, and hands-on operation and troubleshooting of shop equipment.</p>
+          <h3>Prototyping &amp; Composite Fabrication</h3>
+          <p>Rapid 3D printing, carbon fiber and Innegra composite cutting and layups, precision mechanical assembly, and shop equipment troubleshooting.</p>
           <ul class="tag-list">
             <li>3D Printing (TPU)</li>
-            <li>Innegra Composites</li>
+            <li>Carbon Fiber &amp; Innegra</li>
             <li>Lathes &amp; Bandsaws</li>
             <li>Sheet Metal Brakes</li>
           </ul>
@@ -1262,7 +1301,7 @@
       <div class="about-grid">
         <div>
           <p>
-            My path into mechanical engineering started with Arduino projects and competition robotics—where I learned that great CAD only counts once it survives real loads on the shop floor. Today, I lead the Payload Team at the Rutgers Rocket Propulsion Lab, bridging SolidWorks design, ANSYS simulation, composite fabrication, and physical shock testing.
+            My path into mechanical engineering started with Arduino projects and competition robotics—where I learned that great CAD only counts once it survives real loads on the shop floor. Today, I lead the Payload Team at the Rutgers Rocket Propulsion Lab, bridging SolidWorks design, 3D-printed TPU and carbon-fiber/Innegra composite manufacturing, and vibration-table testing.
           </p>
           <p>
             Whether I’m authoring manufacturing work instructions at L’Oréal USA, diagnosing a vibrating bandsaw in the Rutgers Makerspace, or laying out multilevel theater sets, I care about clear root-cause thinking, tight execution, and hardware that works reliably in the real world.
